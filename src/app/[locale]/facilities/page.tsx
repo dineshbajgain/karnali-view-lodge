@@ -1,0 +1,99 @@
+import type { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
+import { generatePageMetadata } from "@/lib/seo";
+import { icons } from "lucide-react";
+
+export async function generateMetadata({ params }: FacilitiesPageProps): Promise<Metadata> {
+  const { locale } = await params;
+  return generatePageMetadata({
+    title: locale === "en" ? "Facilities & Services" : "सुविधा र सेवाहरू",
+    description:
+      locale === "en"
+        ? "Explore the facilities at Karnali View Lodge — free Wi-Fi, AC rooms, on-site restaurant, parking, 24-hour front desk, and more."
+        : "कर्णाली व्यू लजका सुविधाहरू अन्वेषण गर्नुहोस् — नि:शुल्क वाइफाइ, वातानुकूलित कोठा, रेस्टुरेन्ट, पार्किङ, २४ घण्टे फ्रन्ट डेस्क र अन्य।",
+    locale: locale as "en" | "ne",
+    path: "/facilities",
+  });
+}
+import type { LucideIcon } from "lucide-react";
+import { Container } from "@/components/shared/Container";
+import { Breadcrumb } from "@/components/shared/Breadcrumb";
+import { SectionHeading } from "@/components/shared/SectionHeading";
+import { facilities } from "@/../content/facilities";
+import type { Locale, FacilityCategory } from "@/types";
+
+function getIcon(iconName: string): LucideIcon {
+  const iconMap = icons as Record<string, LucideIcon>;
+  return iconMap[iconName] ?? iconMap["Circle"];
+}
+
+const categoryOrder: FacilityCategory[] = ["accommodation", "dining", "services", "property"];
+const categoryLabels: Record<FacilityCategory, { en: string; ne: string }> = {
+  accommodation: { en: "Accommodation", ne: "आवास" },
+  dining: { en: "Dining", ne: "भोजन" },
+  services: { en: "Services", ne: "सेवाहरू" },
+  property: { en: "Property", ne: "सम्पत्ति" },
+};
+
+interface FacilitiesPageProps {
+  params: Promise<{ locale: string }>;
+}
+
+export default async function FacilitiesPage({ params }: FacilitiesPageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations({ locale, namespace: "facilities" });
+  const nav = await getTranslations({ locale, namespace: "nav" });
+  const loc = locale as Locale;
+
+  return (
+    <section className="bg-soft-cream pt-28 pb-20 md:pb-28">
+      <Container>
+        <Breadcrumb items={[{ label: nav("facilities") }]} className="mb-6" />
+        <SectionHeading title={t("title")} subtitle={t("subtitle")} />
+
+        <div className="space-y-12">
+          {categoryOrder.map((category) => {
+            const catFacilities = facilities.filter(
+              (f) => f.category === category
+            );
+            if (catFacilities.length === 0) return null;
+
+            return (
+              <div key={category}>
+                <h2 className="mb-6 font-heading text-2xl font-semibold text-charcoal">
+                  {categoryLabels[category][loc]}
+                </h2>
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {catFacilities.map((facility) => {
+                    const Icon = getIcon(facility.icon);
+                    return (
+                      <div
+                        key={facility.id}
+                        className="flex items-start gap-4 rounded-xl bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                      >
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-river-teal/10">
+                          <Icon className="h-6 w-6 text-river-teal" />
+                        </div>
+                        <div>
+                          <h3 className="font-semibold text-charcoal">
+                            {facility.name[loc]}
+                          </h3>
+                          <p className="mt-1 text-sm text-muted-foreground">
+                            {facility.description[loc]}
+                          </p>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </Container>
+    </section>
+  );
+}

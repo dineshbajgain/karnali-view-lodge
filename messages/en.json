@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "rooms": "Rooms & Accommodation",
+    "gallery": "Gallery",
+    "facilities": "Facilities",
+    "contact": "Contact",
+    "blog": "Travel Guide",
+    "bookNow": "Book Now",
+    "callNow": "Call Now"
+  },
+  "hero": {
+    "title": "Where Peace and Beauty Come Together",
+    "subtitle": "Experience the breathtaking views of the Karnali River, the iconic Karnali Bridge, and the lush green hills of Chisapani.",
+    "exploreRooms": "Explore Rooms",
+    "bookNow": "Book Now"
+  },
+  "intro": {
+    "tagline": "Welcome to Karnali View Lodge",
+    "title": "Your Gateway to Tranquility",
+    "description": "Nestled in the heart of Chisapani, Kailali, Karnali View Lodge offers a serene escape with panoramic views of the Karnali River and its iconic bridge. Our lodge combines traditional Nepali hospitality with modern comfort, providing the perfect base for exploring the natural beauty of far-western Nepal."
+  },
+  "rooms": {
+    "title": "Rooms & Accommodation",
+    "subtitle": "Comfortable rooms with stunning views",
+    "perNight": "per night",
+    "maxGuests": "Max {count} guests",
+    "viewDetails": "View Details",
+    "bookNow": "Book Now",
+    "riverView": "River View",
+    "townView": "Town View",
+    "allRooms": "All Rooms",
+    "amenities": "Amenities",
+    "bedConfig": "Bed Configuration",
+    "roomSize": "Room Size",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Guests",
+    "selectDates": "Select your dates",
+    "continueBooking": "Continue Booking"
+  },
+  "booking": {
+    "title": "Thank You for Choosing Karnali View Lodge!",
+    "message": "To confirm your reservation and check room availability, please contact our lodge directly.",
+    "selectedRoom": "Selected Room",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Guests",
+    "nights": "Nights",
+    "callNow": "Call Now",
+    "whatsapp": "WhatsApp",
+    "close": "Close",
+    "contactNumber": "Contact Number"
+  },
+  "whyUs": {
+    "title": "Why Choose Karnali View Lodge?",
+    "views": {
+      "title": "Breathtaking Views",
+      "description": "Direct panoramic views of the Karnali River, the iconic Karnali Bridge, and surrounding green hills."
+    },
+    "location": {
+      "title": "Prime Location",
+      "description": "Located in Chisapani, a convenient stopover near Bardiya National Park for jungle safari travelers."
+    },
+    "hospitality": {
+      "title": "Warm Hospitality",
+      "description": "Experience genuine Nepali hospitality with our friendly staff, 24-hour front desk, and attentive room service."
+    },
+    "cuisine": {
+      "title": "Local Cuisine",
+      "description": "Savor authentic Nepali dishes including fresh local delicacies in our on-site restaurant."
+    },
+    "comfort": {
+      "title": "Modern Comfort",
+      "description": "Air-conditioned rooms with private bathrooms, balconies, free Wi-Fi, and daily housekeeping."
+    },
+    "value": {
+      "title": "Excellent Value",
+      "description": "Premium lodge experience at affordable pricing, consistently praised by our guests."
+    }
+  },
+  "facilities": {
+    "title": "Facilities & Services",
+    "subtitle": "Everything you need for a comfortable stay"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Discover Karnali View Lodge through our photographs",
+    "viewAll": "View Full Gallery",
+    "categories": {
+      "all": "All",
+      "exterior": "Exterior",
+      "rooms": "Rooms",
+      "dining": "Dining",
+      "views": "Views",
+      "surroundings": "Surroundings"
+    }
+  },
+  "attractions": {
+    "title": "Nearby Attractions",
+    "subtitle": "Explore the wonders around Chisapani"
+  },
+  "testimonials": {
+    "title": "What Our Guests Say",
+    "subtitle": "Rated {rating}/5 from {count} reviews on Google",
+    "source": "Google Reviews"
+  },
+  "location": {
+    "title": "Find Us",
+    "subtitle": "Located in Chisapani, Kailali",
+    "directions": "Directions",
+    "fromAirport": "78 km from Dhangadhi Airport",
+    "address": "Address",
+    "phone": "Phone",
+    "getDirections": "Get Directions"
+  },
+  "cta": {
+    "title": "Ready to Experience Karnali View Lodge?",
+    "subtitle": "Book your stay and wake up to the stunning views of the Karnali River.",
+    "bookNow": "Book Now",
+    "callNow": "Call Now"
+  },
+  "about": {
+    "title": "About Karnali View Lodge",
+    "heroTitle": "Our Story",
+    "intro": "Karnali View Lodge is a premium guesthouse and restaurant situated in the scenic town of Chisapani, Kailali, in the Sudurpashchim Province of Nepal.",
+    "story": "Overlooking the majestic Karnali River and its iconic bridge, our lodge was established with a vision to provide travelers a peaceful retreat that combines natural beauty with warm Nepali hospitality. Whether you are stopping over on your way to Bardiya National Park or simply seeking a serene escape from city life, Karnali View Lodge welcomes you with open arms.",
+    "philosophy": {
+      "title": "Our Hospitality Philosophy",
+      "description": "We believe that true hospitality comes from the heart. Every guest at Karnali View Lodge is treated as family, with personalized attention and genuine care."
+    },
+    "highlights": {
+      "title": "Lodge Highlights",
+      "items": [
+        "Scenic Karnali River and bridge views",
+        "Comfortable AC rooms with private balconies",
+        "On-site restaurant with local Nepali cuisine",
+        "Free Wi-Fi and private parking",
+        "24-hour front desk and room service",
+        "Smoke-free property",
+        "Convenient proximity to Bardiya National Park"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We would love to hear from you",
+    "address": "Address",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "copyAddress": "Copy Address",
+    "copied": "Copied!",
+    "getDirections": "Get Directions"
+  },
+  "blog": {
+    "title": "Travel Guide",
+    "subtitle": "Discover Chisapani, Kailali, and the far-western Nepal region",
+    "readMore": "Read More",
+    "publishedOn": "Published on {date}",
+    "noPosts": "No articles published yet. Check back soon for travel guides and local tips!"
+  },
+  "footer": {
+    "tagline": "Where peace and beauty come together to thrive.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "copyright": "© {year} Karnali View Lodge. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {date}"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: {date}"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "goHome": "Go to Homepage"
+  },
+  "common": {
+    "language": "Language",
+    "english": "English",
+    "nepali": "नेपाली",
+    "switchLanguage": "नेपालीमा हेर्नुहोस्"
+  }
+}
