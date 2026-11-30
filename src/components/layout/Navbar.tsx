@@ -259,7 +259,6 @@ export function Navbar() {
                     {[
                       { href: "/gallery", labelKey: "nav.gallery" },
                       { href: "/facilities", labelKey: "nav.facilities" },
-                      { href: "/blog", labelKey: "nav.blog" },
                     ].map((link) => (
                       <Link
                         key={link.href}

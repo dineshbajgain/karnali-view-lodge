@@ -28,6 +28,7 @@ export const LODGE_REVIEW_COUNT = 111;
 export const NAV_LINKS = [
   { href: "/rooms", labelKey: "nav.roomsShort" },
   { href: "/about", labelKey: "nav.about" },
+  { href: "/blog", labelKey: "nav.blog" },
   { href: "/contact", labelKey: "nav.contact" },
 ] as const;
 
