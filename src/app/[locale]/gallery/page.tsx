@@ -20,6 +20,8 @@ import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { GalleryGrid } from "@/components/gallery/GalleryGrid";
 
+export const instant = false;
+
 interface GalleryPageProps {
   params: Promise<{ locale: string }>;
 }

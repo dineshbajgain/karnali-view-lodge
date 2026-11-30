@@ -31,6 +31,8 @@ export function generateStaticParams() {
   return rooms.map((room) => ({ slug: room.slug }));
 }
 
+export const instant = false;
+
 interface RoomPageProps {
   params: Promise<{ locale: string; slug: string }>;
 }

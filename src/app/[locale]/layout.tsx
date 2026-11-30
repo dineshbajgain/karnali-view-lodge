@@ -54,7 +54,6 @@ export const metadata: Metadata = {
     "Nepal lodge",
   ],
   robots: { index: true, follow: true },
-  icons: { icon: "/favicon.ico" },
 };
 
 interface LocaleLayoutProps {

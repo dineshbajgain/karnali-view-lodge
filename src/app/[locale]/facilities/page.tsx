@@ -36,6 +36,8 @@ const categoryLabels: Record<FacilityCategory, { en: string; ne: string }> = {
   property: { en: "Property", ne: "सम्पत्ति" },
 };
 
+export const instant = false;
+
 interface FacilitiesPageProps {
   params: Promise<{ locale: string }>;
 }

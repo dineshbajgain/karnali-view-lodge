@@ -23,6 +23,8 @@ import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { SEOJsonLd } from "@/components/shared/SEOJsonLd";
 import { generateBreadcrumbJsonLd } from "@/lib/seo";
 
+export const instant = false;
+
 interface AboutPageProps {
   params: Promise<{ locale: string }>;
 }

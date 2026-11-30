@@ -19,6 +19,8 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 
+export const instant = false;
+
 interface BlogPageProps {
   params: Promise<{ locale: string }>;
 }

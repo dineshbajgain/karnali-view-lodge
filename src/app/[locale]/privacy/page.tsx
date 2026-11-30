@@ -4,6 +4,8 @@ import { Container } from "@/components/shared/Container";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { SITE_NAME } from "@/lib/constants";
 
+export const instant = false;
+
 interface PrivacyPageProps {
   params: Promise<{ locale: string }>;
 }

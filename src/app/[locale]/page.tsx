@@ -27,6 +27,8 @@ import { BookingCTA } from "@/components/sections/BookingCTA";
 import { SEOJsonLd } from "@/components/shared/SEOJsonLd";
 import { generateLodgingBusinessJsonLd } from "@/lib/seo";
 
+export const instant = false;
+
 interface HomePageProps {
   params: Promise<{ locale: string }>;
 }
