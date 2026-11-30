@@ -26,13 +26,9 @@ export const LODGE_RATING = 4.3;
 export const LODGE_REVIEW_COUNT = 111;
 
 export const NAV_LINKS = [
-  { href: "/", labelKey: "nav.home" },
+  { href: "/rooms", labelKey: "nav.roomsShort" },
   { href: "/about", labelKey: "nav.about" },
-  { href: "/rooms", labelKey: "nav.rooms" },
-  { href: "/gallery", labelKey: "nav.gallery" },
-  { href: "/facilities", labelKey: "nav.facilities" },
   { href: "/contact", labelKey: "nav.contact" },
-  { href: "/blog", labelKey: "nav.blog" },
 ] as const;
 
 export const CHECK_IN_TIME = "14:00";
