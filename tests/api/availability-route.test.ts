@@ -46,7 +46,7 @@ describe("GET /api/v1/rooms/[slug]/availability", () => {
     );
 
     expect(response.status).toBe(200);
-    expect(response.headers.get("Cache-Control")).toBe("private, max-age=60");
+    expect(response.headers.get("Cache-Control")).toBe("no-store");
     const { data } = await response.json();
     expect(data).toMatchObject({ roomSlug: "deluxe-river-view", start: stay.today, totalUnits: 1 });
     expect(data.unavailableDates).toHaveLength(2);

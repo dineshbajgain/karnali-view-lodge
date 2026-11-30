@@ -28,7 +28,7 @@ export async function GET(request: NextRequest, { params }: AvailabilityRouteCon
     );
     const availability = await getRoomAvailability(getDb(), slug, range);
     return jsonData(availability, {
-      headers: { "Cache-Control": "private, max-age=60" },
+      headers: { "Cache-Control": "no-store" },
     });
   } catch (error) {
     return handleRouteError(error, "Room availability");
