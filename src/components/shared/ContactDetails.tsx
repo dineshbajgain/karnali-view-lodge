@@ -19,12 +19,12 @@ import {
   LODGE_ADDRESS,
   LODGE_COORDINATES,
 } from "@/lib/constants";
+import { AnimatedMap } from "./AnimatedMap";
 
 export function ContactDetails() {
   const t = useTranslations("contact");
   const [copied, setCopied] = useState(false);
 
-  const mapUrl = `https://www.openstreetmap.org/export/embed.html?bbox=${LODGE_COORDINATES.lng - 0.02}%2C${LODGE_COORDINATES.lat - 0.02}%2C${LODGE_COORDINATES.lng + 0.02}%2C${LODGE_COORDINATES.lat + 0.02}&layer=mapnik&marker=${LODGE_COORDINATES.lat}%2C${LODGE_COORDINATES.lng}`;
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${LODGE_COORDINATES.lat},${LODGE_COORDINATES.lng}`;
 
   const handleCopy = async () => {
@@ -136,19 +136,8 @@ export function ContactDetails() {
         </a>
       </div>
 
-      {/* Map */}
-      <div className="overflow-hidden rounded-2xl border border-warm-sand/50 shadow-sm">
-        <iframe
-          title="Karnali View Lodge Location"
-          src={mapUrl}
-          width="100%"
-          height="100%"
-          style={{ minHeight: 500 }}
-          className="border-0"
-          loading="lazy"
-          allowFullScreen
-        />
-      </div>
+      {/* Animated Google Map */}
+      <AnimatedMap height={500} />
     </div>
   );
 }
