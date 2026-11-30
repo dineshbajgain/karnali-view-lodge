@@ -22,7 +22,6 @@ import { FacilitiesSection } from "@/components/sections/Facilities";
 import { GalleryPreview } from "@/components/sections/GalleryPreview";
 import { Attractions } from "@/components/sections/Attractions";
 import { Testimonials } from "@/components/sections/Testimonials";
-import { GoogleReview } from "@/components/sections/GoogleReview";
 import { LocationMap } from "@/components/sections/LocationMap";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 import { SEOJsonLd } from "@/components/shared/SEOJsonLd";
@@ -49,7 +48,6 @@ export default async function HomePage({ params }: HomePageProps) {
       <GalleryPreview />
       <Attractions />
       <Testimonials />
-      <GoogleReview />
       <LocationMap />
       <BookingCTA />
     </>

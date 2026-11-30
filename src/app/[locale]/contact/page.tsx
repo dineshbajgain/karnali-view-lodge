@@ -8,6 +8,7 @@ import { SectionHeading } from "@/components/shared/SectionHeading";
 import { SEOJsonLd } from "@/components/shared/SEOJsonLd";
 import { generateBreadcrumbJsonLd } from "@/lib/seo";
 import { ContactDetails } from "@/components/shared/ContactDetails";
+import { GoogleReview } from "@/components/sections/GoogleReview";
 
 export async function generateMetadata({
   params,
@@ -56,6 +57,8 @@ export default async function ContactPage({ params }: ContactPageProps) {
           <ContactDetails />
         </Container>
       </section>
+
+      <GoogleReview />
     </>
   );
 }
