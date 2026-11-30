@@ -33,3 +33,6 @@ export const NAV_LINKS = [
 
 export const CHECK_IN_TIME = "14:00";
 export const CHECK_OUT_TIME = "11:00";
+
+export const GOOGLE_REVIEW_URL =
+  "https://www.google.com/maps/place/Karnali+View+Lodge,+Chisapani/@28.6425816,81.2804832,17z/data=!4m8!3m7!1s0x39a26ffe84ec6b37:0x569310af148c51e5!8m2!3d28.6425816!4d81.2804832!9m1!1b1!16s%2Fg%2F11lzz75h64";

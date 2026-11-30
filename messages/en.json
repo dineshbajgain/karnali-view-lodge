@@ -107,6 +107,14 @@
     "subtitle": "Rated {rating}/5 from {count} reviews on Google",
     "source": "Google Reviews"
   },
+  "googleReview": {
+    "title": "Enjoyed Your Stay?",
+    "description": "Your feedback helps us improve and helps other travelers discover Karnali View Lodge. Share your experience on Google — it only takes a moment.",
+    "leaveReview": "Leave a Review",
+    "basedOn": "Based on {count} reviews",
+    "scanToReview": "Scan to Review",
+    "scanHint": "Open your phone camera and point it at the QR code"
+  },
   "location": {
     "title": "Find Us",
     "subtitle": "Located in Chisapani, Kailali",
