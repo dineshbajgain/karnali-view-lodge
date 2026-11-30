@@ -168,6 +168,9 @@
     "subtitle": "Discover Chisapani, Kailali, and the far-western Nepal region",
     "readMore": "Read More",
     "publishedOn": "Published on {date}",
+    "minRead": "{time} min read",
+    "relatedArticles": "Related Articles",
+    "allArticles": "All Articles",
     "noPosts": "No articles published yet. Check back soon for travel guides and local tips!"
   },
   "footer": {

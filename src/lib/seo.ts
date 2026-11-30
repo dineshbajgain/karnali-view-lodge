@@ -14,6 +14,7 @@ import {
 } from "./constants";
 import type { Locale } from "@/types";
 import type { Room } from "@/types";
+import type { BlogPost } from "@/../content/blog";
 
 interface PageMetadataParams {
   title: string;
@@ -195,5 +196,34 @@ export function generateBreadcrumbJsonLd(
       name: item.name,
       item: `${SITE_URL}${item.href}`,
     })),
+  };
+}
+
+export function generateArticleJsonLd(post: BlogPost) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title.en,
+    description: post.excerpt.en,
+    image: post.image,
+    url: `${SITE_URL}/en/blog/${post.slug}`,
+    datePublished: post.publishedAt,
+    dateModified: post.publishedAt,
+    author: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/en/blog/${post.slug}`,
+    },
+    wordCount: post.content.en.split(/\s+/).length,
+    inLanguage: ["en", "ne"],
   };
 }

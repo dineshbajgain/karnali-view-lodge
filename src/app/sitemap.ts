@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/constants";
 import { rooms } from "@/../content/rooms";
+import { blogPosts } from "@/../content/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const locales = ["en", "ne"];
@@ -49,6 +50,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
           languages: {
             en: `${SITE_URL}/en/rooms/${room.slug}`,
             ne: `${SITE_URL}/ne/rooms/${room.slug}`,
+          },
+        },
+      });
+    }
+
+    for (const post of blogPosts) {
+      entries.push({
+        url: `${SITE_URL}/${locale}/blog/${post.slug}`,
+        lastModified: new Date(post.publishedAt),
+        changeFrequency: "monthly",
+        priority: 0.7,
+        alternates: {
+          languages: {
+            en: `${SITE_URL}/en/blog/${post.slug}`,
+            ne: `${SITE_URL}/ne/blog/${post.slug}`,
           },
         },
       });
