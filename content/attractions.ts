@@ -12,7 +12,7 @@ export const attractions: Attraction[] = [
       ne: "प्रतिष्ठित कर्णाली पुल लजको ठीक छेउमा अवस्थित छ — सुदूरपश्चिम नेपालको सबैभन्दा महत्त्वपूर्ण ल्यान्डमार्क र दर्शनीय स्थलमध्ये एक। पुल र तलको नदीमाथि सूर्यास्तको रंगीन दृश्य हेर्नुहोस्।",
     },
     distance: "Adjacent",
-    image: "/images/gallery/karnali-bridge.jpg",
+    image: "https://images.unsplash.com/photo-1545893835-abaa50cbe628?w=800&h=600&fit=crop&q=80",
   },
   {
     id: "bardiya-national-park",
@@ -25,7 +25,7 @@ export const attractions: Attraction[] = [
       ne: "नेपालको सबैभन्दा ठूलो र कम अशान्त राष्ट्रिय निकुञ्जमध्ये एक, बंगाल बाघ, एक सिंगे गैंडा, जंगली हात्ती र ५०० भन्दा बढी प्रजातिका चराहरूको घर। लज सफारी भ्रमणका लागि उत्तम आधार हो।",
     },
     distance: "Nearby (across the river)",
-    image: "/images/gallery/bardiya-national-park.jpg",
+    image: "https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=800&h=600&fit=crop&q=80",
   },
   {
     id: "karnali-river",
@@ -38,7 +38,7 @@ export const attractions: Attraction[] = [
       ne: "नेपालको सबैभन्दा लामो नदी लजको ठीक अगाडि भव्य रूपमा बग्छ। कर्णाली नदी र्याफ्टिङ साहसिक, माछा मार्ने र गहिरो घाँटी र हरियाली उपत्यकाहरूमार्फत यसको मनमोहक प्राकृतिक सुन्दरताका लागि प्रसिद्ध छ।",
     },
     distance: "Direct view from lodge",
-    image: "/images/gallery/karnali-river.jpg",
+    image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&h=600&fit=crop&q=80",
   },
   {
     id: "dhangadhi-airport",
@@ -51,6 +51,6 @@ export const attractions: Attraction[] = [
       ne: "काठमाडौं र अन्य प्रमुख शहरहरूसँग जोड्ने नियमित घरेलु उडानसहित नजिकको विमानस्थल। चिसापानीबाट लगभग ७८ किमी टाढा राम्रो सडक सम्पर्कसहित।",
     },
     distance: "78 km",
-    image: "/images/gallery/dhangadhi.jpg",
+    image: "https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=800&h=600&fit=crop&q=80",
   },
 ];

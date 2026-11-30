@@ -57,7 +57,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
           <div className="relative mb-16 overflow-hidden rounded-2xl">
             <div className="relative aspect-[21/9]">
               <Image
-                src="/images/gallery/lodge-exterior-1.jpg"
+                src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1400&h=600&fit=crop&q=80"
                 alt="Karnali View Lodge exterior"
                 fill
                 className="object-cover"
@@ -96,7 +96,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
               </div>
               <div className="relative overflow-hidden rounded-xl">
                 <Image
-                  src="/images/about/lodge-story.jpg"
+                  src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&h=400&fit=crop&q=80"
                   alt="Karnali View Lodge hospitality"
                   width={600}
                   height={400}

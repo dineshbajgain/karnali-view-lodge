@@ -19,8 +19,8 @@ export const rooms: Room[] = [
     roomSize: "24 sqm",
     amenities: ["ac", "wifi", "balcony", "privateBathroom", "shower", "toiletries", "riverView", "roomService"],
     images: [
-      "/images/rooms/deluxe-river-1.jpg",
-      "/images/rooms/deluxe-river-2.jpg",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1590490360182-c33d4a8b8dbc?w=1200&h=800&fit=crop&q=80",
     ],
     view: "river",
     featured: true,
@@ -42,8 +42,8 @@ export const rooms: Room[] = [
     bedConfig: { en: "1 Double Bed", ne: "१ डबल बेड" },
     amenities: ["ac", "wifi", "privateBathroom", "shower", "toiletries", "riverView", "roomService"],
     images: [
-      "/images/rooms/standard-river-1.jpg",
-      "/images/rooms/standard-river-2.jpg",
+      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&h=800&fit=crop&q=80",
     ],
     view: "river",
     featured: true,
@@ -65,8 +65,8 @@ export const rooms: Room[] = [
     bedConfig: { en: "1 Double Bed", ne: "१ डबल बेड" },
     amenities: ["ac", "wifi", "privateBathroom", "shower", "toiletries", "roomService"],
     images: [
-      "/images/rooms/standard-town-1.jpg",
-      "/images/rooms/standard-town-2.jpg",
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=1200&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1587985064135-0366536eab42?w=1200&h=800&fit=crop&q=80",
     ],
     view: "town",
     featured: true,
@@ -89,8 +89,8 @@ export const rooms: Room[] = [
     roomSize: "32 sqm",
     amenities: ["ac", "wifi", "balcony", "privateBathroom", "shower", "toiletries", "riverView", "roomService"],
     images: [
-      "/images/rooms/family-river-1.jpg",
-      "/images/rooms/family-river-2.jpg",
+      "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=1200&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=1200&h=800&fit=crop&q=80",
     ],
     view: "river",
   },

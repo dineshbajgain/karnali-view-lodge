@@ -30,7 +30,7 @@ export function Introduction() {
             <AnimatedItem>
               <div className="relative overflow-hidden rounded-2xl">
                 <Image
-                  src="/images/gallery/lodge-exterior-1.jpg"
+                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop&q=80"
                   alt="Karnali View Lodge exterior with Karnali River"
                   width={800}
                   height={600}

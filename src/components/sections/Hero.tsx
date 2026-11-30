@@ -16,7 +16,7 @@ export function Hero() {
       <div className="absolute inset-0">
         <div
           className="animate-ken-burns h-full w-full bg-cover bg-center"
-          style={{ backgroundImage: "url('/images/hero/hero-main.jpg')" }}
+          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&h=1080&fit=crop&q=80')" }}
           role="img"
           aria-label="Karnali View Lodge with river and bridge panorama"
         />
