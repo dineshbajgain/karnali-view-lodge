@@ -4,17 +4,11 @@ import { useState } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight, Users, Maximize, BedDouble } from "lucide-react";
-import { icons } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BookingForm } from "./BookingForm";
 import { amenityLabels } from "@/../content/rooms";
+import { getIcon } from "@/lib/icon-map";
 import type { Room, Locale } from "@/types";
-
-function getIcon(iconName: string): LucideIcon {
-  const iconMap = icons as Record<string, LucideIcon>;
-  return iconMap[iconName] ?? iconMap["Circle"];
-}
 
 interface RoomDetailProps {
   room: Room;

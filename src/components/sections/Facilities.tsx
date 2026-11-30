@@ -1,18 +1,12 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { icons } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { AnimatedSection, AnimatedItem } from "@/components/shared/AnimatedSection";
 import { Container } from "@/components/shared/Container";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { facilities } from "@/../content/facilities";
+import { getIcon } from "@/lib/icon-map";
 import type { Locale } from "@/types";
-
-function getIcon(iconName: string): LucideIcon {
-  const iconMap = icons as Record<string, LucideIcon>;
-  return iconMap[iconName] ?? iconMap["Circle"];
-}
 
 export function FacilitiesSection() {
   const t = useTranslations("facilities");

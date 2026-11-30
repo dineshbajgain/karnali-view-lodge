@@ -3,7 +3,8 @@ export const SITE_NAME_NE = "कर्णाली व्यू लज";
 export const SITE_TAGLINE = "Where peace and beauty come together to thrive.";
 export const SITE_TAGLINE_NE = "जहाँ शान्ति र सुन्दरता सँगै फस्टाउँछ।";
 
-export const SITE_URL = "https://karnaliviewlodge.com";
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://karnaliviewlodge.com";
 
 export const LODGE_PHONE = "+977-986-4618675";
 export const LODGE_PHONE_RAW = "+9779864618675";
