@@ -9,7 +9,6 @@ import { generatePageMetadata, generateBreadcrumbJsonLd } from "@/lib/seo";
 import { generateHotelRoomJsonLd } from "@/lib/seo";
 import {
   SITE_NAME,
-  SITE_URL,
   LODGE_PHONE_RAW,
   LODGE_WHATSAPP,
 } from "@/lib/constants";

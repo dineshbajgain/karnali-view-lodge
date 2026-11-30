@@ -48,7 +48,6 @@ export default async function BlogDetailPage({ params }: BlogDetailProps) {
 
   setRequestLocale(locale);
   const loc = locale as Locale;
-  const t = await getTranslations({ locale, namespace: "blog" });
   const nav = await getTranslations({ locale, namespace: "nav" });
 
   const related = blogPosts

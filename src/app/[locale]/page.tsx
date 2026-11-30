@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { generatePageMetadata } from "@/lib/seo";
-import { SITE_NAME } from "@/lib/constants";
 import { Hero } from "@/components/sections/Hero";
 
 export async function generateMetadata({ params }: HomePageProps): Promise<Metadata> {

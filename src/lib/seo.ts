@@ -7,7 +7,6 @@ import {
   LODGE_RATING,
   LODGE_REVIEW_COUNT,
   LODGE_FACEBOOK,
-  LODGE_ADDRESS,
   GOOGLE_REVIEW_URL,
   CHECK_IN_TIME,
   CHECK_OUT_TIME,
@@ -34,8 +33,6 @@ export function generatePageMetadata({
   noIndex = false,
 }: PageMetadataParams): Metadata {
   const url = `${SITE_URL}/${locale}${path}`;
-  const alternateLocale = locale === "en" ? "ne" : "en";
-  const alternateUrl = `${SITE_URL}/${alternateLocale}${path}`;
 
   return {
     title,

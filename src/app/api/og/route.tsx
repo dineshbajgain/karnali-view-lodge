@@ -81,8 +81,7 @@ export async function GET() {
             opacity: 0.8,
           }}
         >
-          <span>★★★★☆</span>
-          <span>4.3/5 · 111 Google Reviews</span>
+          <span>4.3/5 Rating · 111 Google Reviews</span>
         </div>
       </div>
     ),
