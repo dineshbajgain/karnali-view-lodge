@@ -6,11 +6,14 @@ import { generatePageMetadata } from "@/lib/seo";
 export async function generateMetadata({ params }: AboutPageProps): Promise<Metadata> {
   const { locale } = await params;
   return generatePageMetadata({
-    title: locale === "en" ? "About Karnali View Lodge" : "कर्णाली व्यू लज बारेमा",
+    title:
+      locale === "en"
+        ? "About Us — Our Story & Hospitality in Chisapani"
+        : "हाम्रो बारेमा — चिसापानीमा हाम्रो कथा र आतिथ्य",
     description:
       locale === "en"
-        ? "Learn about Karnali View Lodge in Chisapani, Kailali — our story, hospitality philosophy, and what makes our lodge special."
-        : "चिसापानी, कैलालीमा कर्णाली व्यू लज बारेमा जान्नुहोस् — हाम्रो कथा, आतिथ्य दर्शन र हाम्रो लजलाई विशेष बनाउने कुरा।",
+        ? "Discover the story of Karnali View Lodge in Chisapani, Kailali. Family-run hospitality, Karnali River views, and warm Nepali welcome since day one."
+        : "चिसापानी, कैलालीमा कर्णाली व्यू लजको कथा पत्ता लगाउनुहोस्। पारिवारिक आतिथ्य, कर्णाली नदीको दृश्य र पहिलो दिनदेखि न्यानो नेपाली स्वागत।",
     locale: locale as "en" | "ne",
     path: "/about",
   });

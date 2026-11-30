@@ -16,12 +16,12 @@ export async function generateMetadata({
   return generatePageMetadata({
     title:
       locale === "en"
-        ? "Rooms & Accommodation"
-        : "कोठा र आवास",
+        ? "Rooms & Prices — From NPR 2,000/Night"
+        : "कोठा र मूल्य — प्रति रात रु २,००० देखि",
     description:
       locale === "en"
-        ? "Explore comfortable AC rooms with Karnali River views, private balconies, and modern amenities at Karnali View Lodge in Chisapani, Kailali."
-        : "चिसापानी, कैलालीमा कर्णाली व्यू लजमा कर्णाली नदीको दृश्य, निजी बालकनी र आधुनिक सुविधासहित आरामदायी वातानुकूलित कोठाहरू अन्वेषण गर्नुहोस्।",
+        ? "Browse AC rooms with Karnali River views at Karnali View Lodge, Chisapani. Deluxe, Standard & Family rooms from NPR 2,000. Free Wi-Fi, private balcony, hot shower."
+        : "चिसापानीमा कर्णाली व्यू लजमा कर्णाली नदी दृश्यसहित वातानुकूलित कोठाहरू हेर्नुहोस्। डिलक्स, स्ट्यान्डर्ड र पारिवारिक कोठा रु २,०००  देखि।",
     locale: locale as "en" | "ne",
     path: "/rooms",
   });

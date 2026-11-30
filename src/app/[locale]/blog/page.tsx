@@ -12,11 +12,14 @@ export async function generateMetadata({
 }: BlogPageProps): Promise<Metadata> {
   const { locale } = await params;
   return generatePageMetadata({
-    title: locale === "en" ? "Travel Guide" : "यात्रा गाइड",
+    title:
+      locale === "en"
+        ? "Travel Guide — Chisapani, Bardiya & Far-West Nepal"
+        : "यात्रा गाइड — चिसापानी, बर्दिया र सुदूरपश्चिम नेपाल",
     description:
       locale === "en"
-        ? "Travel guides and local tips for Chisapani, Kailali and far-western Nepal — explore nearby attractions and plan your visit."
-        : "चिसापानी, कैलाली र सुदूरपश्चिम नेपालका लागि यात्रा गाइड र स्थानीय सुझावहरू।",
+        ? "Travel guides for Chisapani, Kailali — visit Bardiya National Park, Karnali Bridge, local attractions, and plan your far-western Nepal trip."
+        : "चिसापानी, कैलालीका लागि यात्रा गाइड — बर्दिया राष्ट्रिय निकुञ्ज, कर्णाली पुल, स्थानीय आकर्षण र सुदूरपश्चिम नेपाल यात्रा योजना।",
     locale: locale as "en" | "ne",
     path: "/blog",
   });

@@ -12,8 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/facilities",
     "/contact",
     "/blog",
-    "/privacy",
-    "/terms",
   ];
 
   const entries: MetadataRoute.Sitemap = [];
@@ -23,8 +21,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entries.push({
         url: `${SITE_URL}/${locale}${page}`,
         lastModified: new Date("2026-11-30"),
-        changeFrequency: page === "" ? "weekly" : "monthly",
-        priority: page === "" ? 1 : page === "/rooms" ? 0.9 : 0.7,
+        changeFrequency: page === "" ? "weekly" : page === "/blog" ? "weekly" : "monthly",
+        priority:
+          page === "" ? 1.0
+          : page === "/rooms" ? 0.9
+          : page === "/contact" ? 0.9
+          : page === "/about" ? 0.8
+          : page === "/gallery" ? 0.7
+          : page === "/facilities" ? 0.7
+          : 0.5,
         alternates: {
           languages: {
             en: `${SITE_URL}/en${page}`,

@@ -1,6 +1,19 @@
 import type { Metadata } from "next";
-import { SITE_NAME, SITE_URL, LODGE_PHONE_RAW, LODGE_COORDINATES, LODGE_RATING, LODGE_REVIEW_COUNT } from "./constants";
+import {
+  SITE_NAME,
+  SITE_URL,
+  LODGE_PHONE_RAW,
+  LODGE_COORDINATES,
+  LODGE_RATING,
+  LODGE_REVIEW_COUNT,
+  LODGE_FACEBOOK,
+  LODGE_ADDRESS,
+  GOOGLE_REVIEW_URL,
+  CHECK_IN_TIME,
+  CHECK_OUT_TIME,
+} from "./constants";
 import type { Locale } from "@/types";
+import type { Room } from "@/types";
 
 interface PageMetadataParams {
   title: string;
@@ -8,6 +21,7 @@ interface PageMetadataParams {
   locale: Locale;
   path?: string;
   images?: string[];
+  noIndex?: boolean;
 }
 
 export function generatePageMetadata({
@@ -16,6 +30,7 @@ export function generatePageMetadata({
   locale,
   path = "",
   images,
+  noIndex = false,
 }: PageMetadataParams): Metadata {
   const url = `${SITE_URL}/${locale}${path}`;
   const alternateLocale = locale === "en" ? "ne" : "en";
@@ -24,6 +39,7 @@ export function generatePageMetadata({
   return {
     title,
     description,
+    ...(noIndex && { robots: { index: false, follow: true } }),
     alternates: {
       canonical: url,
       languages: {
@@ -39,17 +55,20 @@ export function generatePageMetadata({
       locale: locale === "en" ? "en_US" : "ne_NP",
       alternateLocale: locale === "en" ? "ne_NP" : "en_US",
       type: "website",
-      images: images ?? [`${SITE_URL}/og/default.jpg`],
+      images: images ?? [
+        {
+          url: `${SITE_URL}/api/og`,
+          width: 1200,
+          height: 630,
+          alt: SITE_NAME,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: images ?? [`${SITE_URL}/og/default.jpg`],
-    },
-    other: {
-      "link-alternate-hreflang-x-default": `${SITE_URL}/en${path}`,
-      [`link-alternate-hreflang-${alternateLocale}`]: alternateUrl,
+      images: images ?? [`${SITE_URL}/api/og`],
     },
   };
 }
@@ -60,9 +79,13 @@ export function generateLodgingBusinessJsonLd() {
     "@type": "LodgingBusiness",
     name: SITE_NAME,
     description:
-      "Premium lodge in Chisapani, Kailali with scenic Karnali River views, comfortable AC rooms, and traditional Nepali hospitality.",
+      "Best hotel in Chisapani, Kailali with scenic Karnali River views, comfortable AC rooms, free Wi-Fi, restaurant, and traditional Nepali hospitality. Near Bardiya National Park.",
     url: SITE_URL,
     telephone: LODGE_PHONE_RAW,
+    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&h=800&fit=crop&q=80",
+    priceRange: "NPR 2000 - NPR 4500",
+    currenciesAccepted: "NPR",
+    paymentAccepted: "Cash",
     address: {
       "@type": "PostalAddress",
       streetAddress: "Chisapani",
@@ -76,11 +99,17 @@ export function generateLodgingBusinessJsonLd() {
       latitude: LODGE_COORDINATES.lat,
       longitude: LODGE_COORDINATES.lng,
     },
+    hasMap: GOOGLE_REVIEW_URL,
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: LODGE_RATING,
       reviewCount: LODGE_REVIEW_COUNT,
       bestRating: 5,
+      worstRating: 1,
+    },
+    starRating: {
+      "@type": "Rating",
+      ratingValue: 3,
     },
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "Free Wi-Fi", value: true },
@@ -88,10 +117,69 @@ export function generateLodgingBusinessJsonLd() {
       { "@type": "LocationFeatureSpecification", name: "Air Conditioning", value: true },
       { "@type": "LocationFeatureSpecification", name: "Restaurant", value: true },
       { "@type": "LocationFeatureSpecification", name: "24-Hour Front Desk", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Room Service", value: true },
+      { "@type": "LocationFeatureSpecification", name: "River View Rooms", value: true },
     ],
-    checkinTime: "14:00",
-    checkoutTime: "11:00",
+    sameAs: [LODGE_FACEBOOK],
+    checkinTime: CHECK_IN_TIME,
+    checkoutTime: CHECK_OUT_TIME,
     smokingAllowed: false,
+    numberOfRooms: 4,
+    petsAllowed: false,
+  };
+}
+
+export function generateHotelRoomJsonLd(room: Room) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "HotelRoom",
+    name: room.name.en,
+    description: room.description.en,
+    image: room.images[0],
+    url: `${SITE_URL}/en/rooms/${room.slug}`,
+    occupancy: {
+      "@type": "QuantitativeValue",
+      maxValue: room.maxOccupancy,
+    },
+    bed: {
+      "@type": "BedDetails",
+      typeOfBed: room.bedConfig.en,
+    },
+    offers: {
+      "@type": "Offer",
+      price: room.price,
+      priceCurrency: "NPR",
+      availability: "https://schema.org/InStock",
+      url: `${SITE_URL}/en/rooms/${room.slug}`,
+      seller: {
+        "@type": "LodgingBusiness",
+        name: SITE_NAME,
+      },
+    },
+    amenityFeature: room.amenities
+      .filter((id) => ["ac", "wifi", "balcony", "privateBathroom", "riverView"].includes(id))
+      .map((id) => ({
+        "@type": "LocationFeatureSpecification",
+        name: id === "ac" ? "Air Conditioning" : id === "wifi" ? "Free Wi-Fi" : id === "balcony" ? "Private Balcony" : id === "privateBathroom" ? "Private Bathroom" : "River View",
+        value: true,
+      })),
+  };
+}
+
+export function generateFAQJsonLd(
+  faqs: { question: string; answer: string }[]
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
   };
 }
 

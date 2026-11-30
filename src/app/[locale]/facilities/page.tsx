@@ -29,11 +29,13 @@ export async function generateMetadata({
   const { locale } = await params;
   return generatePageMetadata({
     title:
-      locale === "en" ? "Facilities & Services" : "सुविधा र सेवाहरू",
+      locale === "en"
+        ? "Facilities — Wi-Fi, AC, Restaurant, Parking & More"
+        : "सुविधाहरू — वाइफाइ, वातानुकूलन, रेस्टुरेन्ट, पार्किङ",
     description:
       locale === "en"
-        ? "Explore the facilities at Karnali View Lodge — free Wi-Fi, AC rooms, on-site restaurant, parking, 24-hour front desk, and more."
-        : "कर्णाली व्यू लजका सुविधाहरू अन्वेषण गर्नुहोस् — नि:शुल्क वाइफाइ, वातानुकूलित कोठा, रेस्टुरेन्ट, पार्किङ, २४ घण्टे फ्रन्ट डेस्क र अन्य।",
+        ? "Free Wi-Fi, air-conditioned rooms, on-site restaurant, free parking, hot shower, room service, and 24-hour front desk at Karnali View Lodge, Chisapani."
+        : "कर्णाली व्यू लज, चिसापानीमा नि:शुल्क वाइफाइ, वातानुकूलित कोठा, रेस्टुरेन्ट, नि:शुल्क पार्किङ, तातो शावर, कोठा सेवा र २४ घण्टे फ्रन्ट डेस्क।",
     locale: locale as "en" | "ne",
     path: "/facilities",
   });

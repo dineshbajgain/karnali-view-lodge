@@ -19,6 +19,7 @@ export async function generateMetadata({
         : "कर्णाली व्यू लज वेबसाइटको गोपनीयता नीति।",
     locale: locale as "en" | "ne",
     path: "/privacy",
+    noIndex: true,
   });
 }
 

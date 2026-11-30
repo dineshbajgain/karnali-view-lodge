@@ -19,6 +19,7 @@ export async function generateMetadata({
         : "कर्णाली व्यू लज वेबसाइटका सेवाका सर्तहरू।",
     locale: locale as "en" | "ne",
     path: "/terms",
+    noIndex: true,
   });
 }
 

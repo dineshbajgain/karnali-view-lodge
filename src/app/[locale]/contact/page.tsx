@@ -17,12 +17,12 @@ export async function generateMetadata({
   return generatePageMetadata({
     title:
       locale === "en"
-        ? "Contact Us | Location & Directions"
-        : "सम्पर्क गर्नुहोस् | स्थान र दिशानिर्देश",
+        ? "Contact & Directions — Phone, WhatsApp, Map"
+        : "सम्पर्क र दिशा — फोन, व्हाट्सएप, नक्सा",
     description:
       locale === "en"
-        ? "Contact Karnali View Lodge in Chisapani, Kailali. Call us, WhatsApp, or get directions. Located 78 km from Dhangadhi Airport."
-        : "चिसापानी, कैलालीमा कर्णाली व्यू लजलाई सम्पर्क गर्नुहोस्। कल गर्नुहोस्, व्हाट्सएप गर्नुहोस्, वा दिशानिर्देश प्राप्त गर्नुहोस्।",
+        ? "Call +977-986-4618675 or WhatsApp to book. Karnali View Lodge, Chisapani, Kailali — 78 km from Dhangadhi Airport. Get directions on Google Maps."
+        : "बुक गर्न +977-986-4618675 मा कल वा व्हाट्सएप गर्नुहोस्। कर्णाली व्यू लज, चिसापानी, कैलाली — धनगढी विमानस्थलबाट ७८ किमी। गुगल म्यापमा दिशा पाउनुहोस्।",
     locale: locale as "en" | "ne",
     path: "/contact",
   });

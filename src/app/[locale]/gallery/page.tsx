@@ -13,11 +13,14 @@ export async function generateMetadata({
 }: GalleryPageProps): Promise<Metadata> {
   const { locale } = await params;
   return generatePageMetadata({
-    title: locale === "en" ? "Photo Gallery" : "फोटो ग्यालेरी",
+    title:
+      locale === "en"
+        ? "Photos — Rooms, River Views & Surroundings"
+        : "तस्बिरहरू — कोठा, नदी दृश्य र वरपर",
     description:
       locale === "en"
-        ? "Browse stunning photographs of Karnali View Lodge — rooms, Karnali River views, dining, and the beautiful surroundings of Chisapani."
-        : "कर्णाली व्यू लजका अद्भुत तस्बिरहरू हेर्नुहोस् — कोठाहरू, कर्णाली नदीको दृश्य, भोजन र चिसापानीको सुन्दर वातावरण।",
+        ? "See photos of Karnali View Lodge in Chisapani — river view rooms, the Karnali Bridge, restaurant, lush green surroundings, and guest experiences."
+        : "चिसापानीमा कर्णाली व्यू लजका तस्बिरहरू हेर्नुहोस् — नदी दृश्य कोठा, कर्णाली पुल, रेस्टुरेन्ट, हरियो वातावरण र पाहुनाको अनुभव।",
     locale: locale as "en" | "ne",
     path: "/gallery",
   });

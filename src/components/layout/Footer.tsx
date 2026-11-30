@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { Phone, MapPin, ExternalLink } from "lucide-react";
 import {
@@ -14,6 +14,7 @@ const CURRENT_YEAR = 2026;
 
 export function Footer() {
   const t = useTranslations();
+  const locale = useLocale() as "en" | "ne";
   const year = CURRENT_YEAR;
 
   return (
@@ -73,7 +74,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2 text-sm text-white/70">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0" />
-                {LODGE_ADDRESS.en}
+                {LODGE_ADDRESS[locale]}
               </li>
             </ul>
           </div>

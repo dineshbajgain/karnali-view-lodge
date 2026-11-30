@@ -39,19 +39,27 @@ const notoDevanagari = Noto_Sans_Devanagari({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} | Premium Lodge in Chisapani, Kailali`,
+    default: `${SITE_NAME} — Best Hotel in Chisapani, Kailali`,
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "Experience breathtaking Karnali River views, comfortable AC rooms, and traditional Nepali hospitality at Karnali View Lodge in Chisapani, Kailali.",
+    "Book river-view AC rooms at Karnali View Lodge, Chisapani, Kailali. Stunning Karnali River views, free Wi-Fi, restaurant, near Bardiya National Park. From NPR 2,000/night.",
   keywords: [
     "Karnali View Lodge",
+    "hotel in Chisapani",
+    "hotel in Kailali",
     "lodge in Chisapani",
-    "hotel Kailali",
-    "Karnali River view",
-    "accommodation near Bardiya National Park",
     "Chisapani hotel",
+    "Kailali hotel",
+    "Karnali River view hotel",
+    "accommodation near Bardiya National Park",
     "Nepal lodge",
+    "budget hotel Kailali",
+    "river view lodge Nepal",
+    "Chisapani Kailali accommodation",
+    "hotel near Karnali bridge",
+    "far west Nepal hotel",
+    "Sudurpashchim hotel",
   ],
   robots: { index: true, follow: true },
 };
