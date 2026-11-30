@@ -1,0 +1,21 @@
+# SITE_HOST decides the mode:
+#   :80                              plain HTTP on the server IP (first smoke test only)
+#   203-0-113-10.sslip.io            free automatic HTTPS before you own a domain
+#   karnaliviewlodge.com, www.karnaliviewlodge.com   the real domain
+{$SITE_HOST} {
+	encode zstd gzip
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options SAMEORIGIN
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	request_body {
+		max_size 1MB
+	}
+
+	reverse_proxy app:3000
+}

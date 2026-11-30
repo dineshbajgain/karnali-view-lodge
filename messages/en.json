@@ -39,7 +39,16 @@
     "checkOut": "Check-out",
     "guests": "Guests",
     "selectDates": "Select your dates",
-    "continueBooking": "Continue Booking"
+    "continueBooking": "Continue Booking",
+    "guestName": "Your name",
+    "guestNamePlaceholder": "Full name",
+    "guestPhone": "Phone / WhatsApp",
+    "guestPhonePlaceholder": "+977 98XXXXXXXX",
+    "nightsCount": "{count, plural, one {# night} other {# nights}}",
+    "unavailableHint": "Greyed-out dates are fully booked.",
+    "sending": "Sending…",
+    "errorUnavailable": "Sorry, some of those nights were just booked. Please choose other dates.",
+    "errorInvalid": "Please check your name, phone number and dates."
   },
   "booking": {
     "title": "Thank You for Choosing Karnali View Lodge!",
@@ -52,7 +61,9 @@
     "callNow": "Call Now",
     "whatsapp": "WhatsApp",
     "close": "Close",
-    "contactNumber": "Contact Number"
+    "contactNumber": "Contact Number",
+    "reference": "Booking reference",
+    "referenceHint": "We've received your request. Call or WhatsApp us with this reference to confirm your stay."
   },
   "whyUs": {
     "title": "Why Choose Karnali View Lodge?",

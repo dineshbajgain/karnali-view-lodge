@@ -62,20 +62,23 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
                   Information We Collect
                 </h2>
                 <p className="leading-relaxed text-muted-foreground">
-                  {SITE_NAME} does not collect personal information through this
-                  website. We do not require user accounts, store booking data,
-                  or process online payments.
+                  When you send a booking enquiry from a room page, {SITE_NAME}{" "}
+                  stores your name, phone number, chosen dates, number of guests
+                  and any message you add. We do not require user accounts or
+                  process online payments.
                 </p>
               </div>
 
               <div>
                 <h2 className="mb-3 font-heading text-xl font-semibold text-charcoal">
-                  Contact Information
+                  How We Use and Keep Your Details
                 </h2>
                 <p className="leading-relaxed text-muted-foreground">
-                  When you contact us via phone or WhatsApp to make a booking
-                  enquiry, we may collect your name, phone number, and booking
-                  preferences to process your reservation request.
+                  We use these details only to reply to your enquiry and manage
+                  your stay, including when you contact us by phone or WhatsApp.
+                  They are kept on our own server, are only available to lodge
+                  staff, and are never sold or shared for marketing. Contact us
+                  at any time to correct or delete them.
                 </p>
               </div>
 

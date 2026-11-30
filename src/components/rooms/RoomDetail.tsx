@@ -148,6 +148,7 @@ export function RoomDetail({ room }: RoomDetailProps) {
             <span className="text-muted-foreground"> / {t("perNight")}</span>
           </div>
           <BookingForm
+            roomSlug={room.slug}
             roomName={room.name[locale]}
             maxOccupancy={room.maxOccupancy}
           />

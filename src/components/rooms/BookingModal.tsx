@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { Phone, MessageCircle, X, CalendarDays, Users, Moon, BedDouble } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { scaleIn } from "@/lib/animations";
+import { buildWhatsAppBookingMessage, buildWhatsAppUrl } from "@/lib/booking-helpers";
 import { LODGE_PHONE, LODGE_PHONE_RAW, LODGE_WHATSAPP } from "@/lib/constants";
 import {
   Dialog,
@@ -20,6 +21,8 @@ interface BookingModalProps {
   checkOut: string;
   guests: number;
   nights: number;
+  guestName?: string;
+  reference?: string;
 }
 
 export function BookingModal({
@@ -30,20 +33,23 @@ export function BookingModal({
   checkOut,
   guests,
   nights,
+  guestName,
+  reference,
 }: BookingModalProps) {
   const t = useTranslations("booking");
 
-  const whatsappMessage = encodeURIComponent(
-    `Hello! I would like to book a room at Karnali View Lodge.\n\n` +
-      `Room: ${roomName}\n` +
-      `Check-in: ${checkIn}\n` +
-      `Check-out: ${checkOut}\n` +
-      `Guests: ${guests}\n` +
-      `Nights: ${nights}\n\n` +
-      `Please confirm availability. Thank you!`
+  const whatsappUrl = buildWhatsAppUrl(
+    LODGE_WHATSAPP,
+    buildWhatsAppBookingMessage({
+      roomName,
+      checkIn,
+      checkOut,
+      guests,
+      nights,
+      guestName,
+      reference,
+    })
   );
-
-  const whatsappUrl = `https://wa.me/${LODGE_WHATSAPP}?text=${whatsappMessage}`;
 
   return (
     <Dialog open={open} onOpenChange={(isOpen) => !isOpen && onClose()}>
@@ -69,12 +75,20 @@ export function BookingModal({
                   {t("title")}
                 </DialogTitle>
                 <DialogDescription className="mt-2 text-sm text-white/80">
-                  {t("message")}
+                  {reference ? t("referenceHint") : t("message")}
                 </DialogDescription>
               </div>
 
               {/* Booking Details */}
               <div className="p-6">
+                {reference && (
+                  <div className="mb-4 rounded-xl border-2 border-dashed border-river-teal/40 bg-river-teal/5 p-4 text-center">
+                    <p className="text-xs text-muted-foreground">{t("reference")}</p>
+                    <p className="mt-1 font-mono text-2xl font-bold tracking-wider text-river-teal">
+                      {reference}
+                    </p>
+                  </div>
+                )}
                 <div className="space-y-3 rounded-xl bg-soft-cream p-4">
                   <div className="flex items-center gap-3 text-sm">
                     <BedDouble className="h-4 w-4 text-river-teal" />
